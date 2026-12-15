@@ -1,0 +1,43 @@
+name: save_up
+description: "SaveUp — Smart expense tracker & savings goals with AI insights."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_ai: ^2.0.0
+  firebase_app_check: ^0.3.0
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # AI
+  google_generative_ai: ^0.4.6
+
+  # UI & utilities
+  fl_chart: ^0.69.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  flutter_animate: ^4.5.0
+  confetti: ^0.7.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+  uses-material-design: true
