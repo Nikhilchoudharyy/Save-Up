@@ -18,13 +18,7 @@ A modern Flutter app that helps you **track expenses**, **set savings goals**, a
 - 🌙 **Dark Mode** — System-adaptive theming
 - 📱 **Responsive UI** — Works on phones and tablets
 
-## 📸 Screenshots
 
-| Dashboard | Expenses | Goals | Goal Detail |
-|-----------|----------|-------|-------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Expenses](screenshots/expenses.png) | ![Goals](screenshots/goals.png) | ![Goal](screenshots/goal.png) |
-
-> 📌 Add your screenshots to a `screenshots/` folder.
 
 ## 🛠️ Tech Stack
 
